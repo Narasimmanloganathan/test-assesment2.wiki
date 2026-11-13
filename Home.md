@@ -10,6 +10,7 @@ To use ON Break feature, follow these steps:
 1. Select **Availability** tab.
 1. On the Availability tab, set the status to **On Break**.
 1. Select the break time 15 or 30 minutes.
+
 Note:
 If your status is **On Break**, no new alerts are sent to that caregiver.
 
